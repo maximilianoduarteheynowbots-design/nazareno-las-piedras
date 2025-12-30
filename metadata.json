@@ -1,0 +1,8 @@
+
+{
+  "name": "Iglesia del Nazareno Las Piedras - Uruguay",
+  "description": "Landing page oficial de la Iglesia del Nazareno en Las Piedras, Uruguay. Información sobre cultos, contacto y el próximo Campamento de Carnaval 2026.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
